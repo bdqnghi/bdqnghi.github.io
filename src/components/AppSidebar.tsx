@@ -93,7 +93,8 @@ export default function AppSidebar({ onNavigate }: { onNavigate?: () => void }) 
 
         <div className="space-y-xs">
           <p className="font-serif text-[25px] font-medium tracking-tight">Dr. Nghi D. Q. Bui</p>
-          <p className="text-xs text-muted-foreground">Research Scientist at Google</p>
+          <p lang="vi" className="text-xs text-muted-foreground mt-1">Bùi Duy Quốc Nghị</p>
+          <p className="text-xs text-muted-foreground">Staff Research Scientist at Google</p>
         </div>
 
         <nav className="w-full border-t border-border/60 pt-4" aria-label="Main navigation">

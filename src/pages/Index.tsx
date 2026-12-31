@@ -17,7 +17,12 @@ const Index = () => {
       <div className="mb-6">
         <div className="prose max-w-none">
           <p className="text-sm leading-relaxed mb-3 break-words">
-            I'm a Research Scientist at{" "}
+            My name is Nghi D. Q. Bui. My Vietnamese name is <span lang="vi">Bùi Duy Quốc Nghị</span>,
+            written without diacritics as Bui Duy Quoc Nghi or, in Western name order, as Nghi Duy Quoc Bui.
+            I also use the shorter name Nghi Bui.
+          </p>
+          <p className="text-sm leading-relaxed mb-3 break-words">
+            I'm a Staff Research Scientist at{" "}
             <a href="https://research.google/" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Google Research</a>.
             {" "}I'm as much a builder as a researcher. My work spans model post-training, reinforcement
             learning, and code reasoning, alongside the harnesses, tools, and context management that

@@ -48,6 +48,22 @@ const Footer = () => {
               <Twitter className="w-4 h-4" />
               <span className="hidden sm:inline">X</span>
             </a>
+            <a
+              href="https://www.wikidata.org/wiki/Q130882335"
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="text-sm text-muted-foreground hover:text-accent transition-colors"
+            >
+              Wikidata
+            </a>
+            <a
+              href="https://orcid.org/0000-0003-1984-4329"
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="text-sm text-muted-foreground hover:text-accent transition-colors"
+            >
+              ORCID
+            </a>
             <a 
               href="https://scholar.google.com/citations?user=QwybxYsAAAAJ&hl=en" 
               target="_blank" 
